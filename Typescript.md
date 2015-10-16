@@ -31,6 +31,8 @@ Our main goal is that we now have contracts(typed data structures) between serve
 ### Compiler
 ![compiler example](images/1.png)
 
+TS does not generate any runtime type-checking code! It outputs almost the same code you wrote except for the types stripped.
+
 
 ## Practical use
 
