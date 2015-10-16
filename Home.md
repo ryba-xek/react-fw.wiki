@@ -13,8 +13,8 @@ As web apps grew over the years they became as rich and complex as common deskto
 Framework is based on three things:
 
 1. [[Typescript]] — this is a JS-like language+compiler
-2. Flux-like architecture — this is one-way-data-flow MVC.
-3. React UI library — this is a templating library on steroids
+2. [[Flux-like architecture|Flux]] — this is one-way-data-flow MVC.
+3. [[React UI library|React]] — this is a templating library on steroids
 
 
 [[Coding tools]]
