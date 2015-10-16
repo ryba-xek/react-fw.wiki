@@ -1,0 +1,1 @@
+[Index page](https://github.com/ryba-xek/react-fw/wiki/Index) © Acronis 2015
