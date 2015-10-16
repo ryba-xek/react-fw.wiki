@@ -42,11 +42,18 @@ What you will encounter in the code:
 
 ### Imports
     
-    import Action from '../../../core/Action'  --- this imports whatever exported with ‘export default’ statement and names it ‘Action’.
-    import './template'  --- rarely used, this file will be included and run, but you get no links to its scope 
-    import {Injector, IInjectable} from '../core/Injector'  --- this imports things named ‘Injector’, ‘IInjectable’ exported with ‘export’ statement (not export default!)
-    import * as _ from "lodash";   --- do not use this. It is a compatibility fix for external JS libraries.
-    import $ = require("zepto");   --- do not use this. It is a compatibility fix for external JS libraries.
+    # this imports whatever exported with ‘export default’ statement and names it ‘Action’.
+    import Action from '../../../core/Action'  
+    
+    # rarely used, this file will be included and run, but you get no links to its scope 
+    import './template'
+
+    # this imports things named ‘Injector’, ‘IInjectable’ exported with ‘export’ statement (not with ‘export default’!)
+    import {Injector, IInjectable} from '../core/Injector'
+
+    # do not use this. It is a compatibility fix for external JS libraries.
+    import * as _ from "lodash";
+    import $ = require("zepto");
 
 ### Generics
 
