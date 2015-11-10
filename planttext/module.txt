@@ -1,0 +1,21 @@
+@startuml
+
+title Module
+
+class Module {
+    +string name = 'main0'
+    +string type = 'main'
+}
+
+class Injector
+class Dispatcher
+class Controller
+class initial_data
+
+Module --|> Injector: props.injector
+Injector --|> Dispatcher: 'dispatcher'
+Injector --|> Controller: 'controller'
+Module --|> initial_data: props.initial_data
+
+
+@enduml
