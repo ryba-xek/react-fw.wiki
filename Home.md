@@ -2,12 +2,16 @@
 
 ## Some intro:
 An intro video into React:
+
 ![React intro](http://img.youtube.com/vi/x7cQ3mrcKaY/1.jpg)
+
 https://www.youtube.com/watch?t=993&v=x7cQ3mrcKaY
 
 
 A video about Flux architecture: 
+
 ![Flux intro](http://img.youtube.com/vi/nYkdrAPrdcw/1.jpg)
+
 https://www.youtube.com/watch?list=PLb0IAmt7-GS188xDYE-u1ShQmFFGbrk0v&t=621&v=nYkdrAPrdcw
 
 ## Foreword
